@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoStats Extension Privacy Policy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            color: #333;
+        }
+        h1, h2 {
+            color: #222;
+        }
+    </style>
+</head>
+<body>
+    <h1>RoStats Extension Privacy Policy</h1>
+
+    <p>Last updated: December 2025</p>
+
+    <h2>Data Collected</h2>
+    <p>The RoStats extension reads certain data from Roblox web pages, such as which games you visit and cookies needed to identify your session for displaying statistics. It also stores this data locally on your computer using your browser's storage.</p>
+
+    <h2>How Data is Used</h2>
+    <p>All data collected is used <strong>only</strong> to display statistics, recent games, and gameplay information within the extension popup. This information never leaves your computer and is never transmitted to any server or third party.</p>
+
+    <h2>Cookies and Storage</h2>
+    <p>The extension may read cookies from Roblox to determine which pages or games you are visiting. All such data is stored in <code>chrome.storage.local</code> on your browser and is never shared externally.</p>
+
+    <h2>Data Security</h2>
+    <p>Since all information is kept locally on your device, your data remains private. The extension does not collect personal information such as your password, Roblox security tokens, or financial information.</p>
+
+    <h2>Contact</h2>
+    <p>If you have any questions or concerns about this privacy policy, please contact us at: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+</body>
+</html>
